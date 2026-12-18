@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>High-Temperature Furnace Camera (2000°C) & ATEX/IECEx Zone 1 Thermal Specs</title>
+  <meta name="description" content="Open engineering tables for high-temperature rotary kiln / steel EAF / boiler cameras, cooling water & instrument air purge sizing, and drop-in retrofits for Lenox, J.M. Canty, AMETEK Land, Videotec, Pelco, Durag, and FLIR OGI." />
+  <style>
+    :root { --bg:#0b1120; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#f97316; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:980px; margin:0 auto; padding:36px 20px 64px; }
+    .badge { display:inline-block; padding:4px 10px; border-radius:999px; font-size:12px; font-weight:700; background:rgba(255,255,255,.08); color:var(--accent); }
+    h1 { font-size:32px; line-height:1.25; margin:14px 0 10px; }
+    h2 { font-size:20px; margin:30px 0 12px; border-left:3px solid var(--accent); padding-left:10px; }
+    p, li { color:#d1d5db; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px 22px; margin:18px 0; }
+    .cta { display:inline-block; margin-top:10px; margin-right:10px; padding:10px 18px; border-radius:10px; background:var(--accent); color:#0b1120; font-weight:700; }
+    .cta-sec { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+    .tbl-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { padding:10px 12px; border-bottom:1px solid var(--border); text-align:left; }
+    th { color:#9ca3af; font-weight:600; background:rgba(255,255,255,.03); }
+    footer { margin-top:42px; padding-top:18px; border-top:1px solid var(--border); font-size:13px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Open Engineering Reference · v1.1.0 (2026-12-19)</span>
+    <h1>2000°C Furnace Endoscope Camera, Cooling Sizing & Ex Zone 1 OEM Retrofit Reference</h1>
+    <p>Industrial vision engineering dataset for cement plants, steel mills, glass melting furnaces, waste-to-energy boilers, and petrochemical refineries — covering 600–2000°C cooling calculations, Ex db IIC T6 Gb certifications, and legacy OEM retrofit matrices.</p>
+    <div>
+      <a class="cta" href="https://pyroexvision.com/cooling-calculator/" rel="noopener">Open Furnace Camera Cooling Flow & Probe Length Calculator →</a>
+      <a class="cta cta-sec" href="https://pyroexvision.com/" rel="noopener">Visit PYROEX VISION Official Site</a>
+      <a class="cta cta-sec" href="https://github.com/Forestgolden/furnace-camera-ex-thermal-specs" rel="noopener">Download CSV on GitHub</a>
+    </div>
+
+    <div class="card">
+      <h2>Quick Engineering Reference Table</h2>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Legacy OEM / Plant Zone</th><th>Operating Duty</th><th>Key Engineering Spec</th><th>Full Retrofit / Deployment Guide</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Lenox FireSight 6550 / 6560</strong></td><td>Cement Kiln / Power Boiler</td><td>Up to 2000°C Water+Air Auto-Retract</td><td><a href="https://pyroexvision.com/replacements/lenox-firesight-furnace-camera-replacement/" rel="noopener">Lenox FireSight Retrofit →</a></td></tr>
+<tr><td><strong>J.M. Canty FuseView</strong></td><td>Refinery / Kiln Process View</td><td>Fused-Glass Pressure & High-Temp</td><td><a href="https://pyroexvision.com/replacements/jm-canty-furnace-camera-alternative/" rel="noopener">J.M. Canty Alternative →</a></td></tr>
+<tr><td><strong>AMETEK Land NIR-B / Cyclops</strong></td><td>Reheating / Glass Radiometric</td><td>Near-IR Thermal Profile & Modbus</td><td><a href="https://pyroexvision.com/replacements/ametek-land-nir-b-furnace-thermal-alternative/" rel="noopener">AMETEK Land NIR-B Alt →</a></td></tr>
+<tr><td><strong>FLIR G300a / GFx320 OGI</strong></td><td>Petrochemical Tank Farm CH4</td><td>3.2–3.4 µm Cooled OGI Ex Zone 1</td><td><a href="https://pyroexvision.com/replacements/flir-gf320-g300a-fixed-ogi-methane-alternative/" rel="noopener">FLIR OGI Alternative →</a></td></tr>
+<tr><td><strong>Videotec ULISSE / Pelco ExSite</strong></td><td>Offshore LNG / Chemical Plant</td><td>316L Stainless Ex db IIC T6 Gb</td><td><a href="https://pyroexvision.com/replacements/videotec-ulisse-maximus-ex-alternative/" rel="noopener">Videotec / Pelco Ex Alt →</a></td></tr>
+<tr><td><strong>Durag D-VTA / VisioFire</strong></td><td>Coal & WtE Grate Boiler</td><td>Auto-Retract Fail-Safe Interlock</td><td><a href="https://pyroexvision.com/replacements/durag-d-vta-visiofire-boiler-camera-replacement/" rel="noopener">Durag Boiler Retrofit →</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Engineering Tools, Guides &amp; Cross-Reference Links</h2>
+      <ul>
+        <li><a href="https://pyroexvision.com/cooling-calculator/" rel="noopener"><strong>Interactive Furnace Camera Cooling Water/Air & Probe Sizing Calculator</strong></a> — Calculate L/min water flow, Nm3/h air purge, minimum probe length, and fail-safe retract thresholds.</li>
+<li><a href="https://pyroexvision.com/replacements/" rel="noopener"><strong>8 Legacy OEM Furnace & Ex Camera Drop-In Replacement Hub</strong></a> — Side-by-side retrofit checklists for Lenox, Canty, AMETEK Land, Videotec, Pelco, Durag, Axis, and FLIR.</li>
+<li><a href="https://pyroexvision.com/applications/" rel="noopener"><strong>6 Heavy-Industry Deployment Engineering Guides</strong></a> — Cement rotary kiln, steel EAF, WtE boiler, glass tank, petrochemical OGI, and offshore LNG.</li>
+<li><a href="https://pyroexvision.com/guides/explosion-proof-thermal-methane-guide/" rel="noopener"><strong>Explosion-Proof Thermal & Methane (CH4) OGI Deployment Guide</strong></a> — 24/7 continuous methane optical gas imaging for Zone 1/2 refineries.</li>
+      </ul>
+    </div>
+
+    <footer>
+      Maintained by <a href="https://pyroexvision.com/" rel="noopener">PYROEX VISION</a> · Open CSV datasets licensed under CC BY 4.0 · Technical desk: <a href="mailto:sales@pyroexvision.com">sales@pyroexvision.com</a>
+    </footer>
+  </div>
+</body>
+</html>
