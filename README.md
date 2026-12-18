@@ -31,3 +31,13 @@ PYROEX VISION is an independent industrial equipment manufacturer and is not aff
 - Website: https://pyroexvision.com
 - Engineering RFQ Desk: `sales@pyroexvision.com` | WhatsApp: `+86 130 4930 1888`
 - Dataset License: [CC BY 4.0](LICENSE)
+
+
+## Latest Interactive Tools & Reference Guides (v1.1.0)
+
+- **Live HTML Reference Portal**: https://forestgolden.github.io/furnace-camera-ex-thermal-specs/
+- **Open Furnace Camera Cooling Flow & Probe Length Calculator**: https://pyroexvision.com/cooling-calculator/
+- [Interactive Furnace Camera Cooling Water/Air & Probe Sizing Calculator](https://pyroexvision.com/cooling-calculator/) — Calculate L/min water flow, Nm3/h air purge, minimum probe length, and fail-safe retract thresholds.
+- [8 Legacy OEM Furnace & Ex Camera Drop-In Replacement Hub](https://pyroexvision.com/replacements/) — Side-by-side retrofit checklists for Lenox, Canty, AMETEK Land, Videotec, Pelco, Durag, Axis, and FLIR.
+- [6 Heavy-Industry Deployment Engineering Guides](https://pyroexvision.com/applications/) — Cement rotary kiln, steel EAF, WtE boiler, glass tank, petrochemical OGI, and offshore LNG.
+- [Explosion-Proof Thermal & Methane (CH4) OGI Deployment Guide](https://pyroexvision.com/guides/explosion-proof-thermal-methane-guide/) — 24/7 continuous methane optical gas imaging for Zone 1/2 refineries.
